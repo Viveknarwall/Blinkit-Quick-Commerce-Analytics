@@ -1,7 +1,7 @@
 # 🛒 Blinkit – Quick Commerce Sales & Business Performance Analytics
 
 \<p align="center">
-&#x20; \*\*An End-to-End Business Intelligence Project using Microsoft Power BI\*\*
+&#x20; \<strong>An End-to-End Business Intelligence Project using Microsoft Power BI\</strong>
 \</p>
 
 \<p align="center">
@@ -69,7 +69,6 @@ flowchart TD
     B --> C["🔗 Data Modelling"]
     C --> D["🧮 DAX Calculations"]
     D --> E["📊 Dashboard Development"]
-    E --> F["💡 Business Insights"]
 ```
 
 ### Work Performed
@@ -131,7 +130,7 @@ Focuses on monthly, quarterly and yearly sales performance.
 
 ## 📸 Dashboard Preview
 
-The complete dashboard screenshots and PDF report are included in this project.
+The complete dashboard PDF report are included in this project.
 
 📄 Open `DashBoard.pdf` to view all four dashboard pages.
 
