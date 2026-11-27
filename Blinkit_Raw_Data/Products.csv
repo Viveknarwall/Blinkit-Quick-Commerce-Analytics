@@ -1,0 +1,505 @@
+product_id,product_name,brand,category,sub_category,unit,mrp,unit_cost,launch_date,is_perishable
+PR0001,DailyFresh Mango Pack of 2,DailyFresh,Fruits & Vegetables,Mango,Pack of 2,300.99,218.06,2022-05-05,Yes
+PR0002,Coca-Cola Onion Pack of 6,Coca-Cola,Fruits & Vegetables,Onion,Pack of 6,390.52,241.0,2023-01-25,Yes
+PR0003,Dove Potato 500 g,Dove,Fruits & Vegetables,Potato,500 g,201.41,125.92,2023-05-27,Yes
+PR0004,FarmRoot Mango 1 L,FarmRoot,Fruits & Vegetables,Mango,1 L,367.45,287.02,2022-07-20,Yes
+PR0005,Surf Excel Apple Pack of 6,Surf Excel,Fruits & Vegetables,Apple,Pack of 6,26.35,15.16,2023-04-30,Yes
+PR0006,Nestle Banana 1 L,Nestle,Fruits & Vegetables,Banana,1 L,226.98,177.83,2022-05-01,Yes
+PR0007,Nestle Banana 200 g,Nestle,Fruits & Vegetables,Banana,200 g,443.68,275.79,2024-07-20,Yes
+PR0008,Nestle Tomato Pack of 2,Nestle,Fruits & Vegetables,Tomato,Pack of 2,431.65,353.42,2025-02-12,Yes
+PR0009,Dove Spinach 500 g,Dove,Fruits & Vegetables,Spinach,500 g,101.66,61.89,2022-04-30,Yes
+PR0010,Surf Excel Potato 200 g,Surf Excel,Fruits & Vegetables,Potato,200 g,341.63,193.17,2025-04-11,Yes
+PR0011,Surf Excel Onion Pack of 6,Surf Excel,Fruits & Vegetables,Onion,Pack of 6,248.38,140.42,2024-11-06,Yes
+PR0012,Amul Apple 200 g,Amul,Fruits & Vegetables,Apple,200 g,275.87,202.02,2023-04-27,Yes
+PR0013,FarmRoot Onion 500 ml,FarmRoot,Fruits & Vegetables,Onion,500 ml,125.87,89.43,2025-06-22,Yes
+PR0014,Nestle Apple Pack of 2,Nestle,Fruits & Vegetables,Apple,Pack of 2,270.98,187.29,2023-06-19,Yes
+PR0015,Coca-Cola Banana 500 g,Coca-Cola,Fruits & Vegetables,Banana,500 g,134.21,78.56,2025-08-14,Yes
+PR0016,Dove Tomato 1 kg,Dove,Fruits & Vegetables,Tomato,1 kg,419.48,336.69,2022-01-20,Yes
+PR0017,Tata Onion 500 ml,Tata,Fruits & Vegetables,Onion,500 ml,448.32,255.44,2023-03-13,Yes
+PR0018,Haldiram's Potato 500 g,Haldiram's,Fruits & Vegetables,Potato,500 g,421.3,331.91,2023-05-16,Yes
+PR0019,Haldiram's Tomato 500 g,Haldiram's,Fruits & Vegetables,Tomato,500 g,208.42,145.2,2023-09-12,Yes
+PR0020,Surf Excel Potato 200 g,Surf Excel,Fruits & Vegetables,Potato,200 g,307.18,214.95,2025-09-20,Yes
+PR0021,Amul Apple 1 kg,Amul,Fruits & Vegetables,Apple,1 kg,69.63,40.31,2025-02-07,Yes
+PR0022,Haldiram's Banana 1 kg,Haldiram's,Fruits & Vegetables,Banana,1 kg,280.08,208.31,2023-02-21,Yes
+PR0023,Haldiram's Spinach 500 ml,Haldiram's,Fruits & Vegetables,Spinach,500 ml,230.07,182.78,2022-04-15,Yes
+PR0024,Nestle Apple Pack of 6,Nestle,Fruits & Vegetables,Apple,Pack of 6,138.97,76.57,2022-09-25,Yes
+PR0025,Haldiram's Spinach 500 g,Haldiram's,Fruits & Vegetables,Spinach,500 g,338.73,236.76,2024-05-25,Yes
+PR0026,DailyFresh Potato 200 g,DailyFresh,Fruits & Vegetables,Potato,200 g,52.35,41.27,2022-11-02,Yes
+PR0027,DailyFresh Potato Pack of 6,DailyFresh,Fruits & Vegetables,Potato,Pack of 6,178.76,124.99,2024-05-30,Yes
+PR0028,DailyFresh Banana 1 kg,DailyFresh,Fruits & Vegetables,Banana,1 kg,176.8,141.78,2022-03-23,Yes
+PR0029,Britannia Tomato Pack of 2,Britannia,Fruits & Vegetables,Tomato,Pack of 2,127.3,73.55,2025-02-20,Yes
+PR0030,Nestle Mango 500 ml,Nestle,Fruits & Vegetables,Mango,500 ml,342.28,273.81,2023-04-30,Yes
+PR0031,Amul Mango Pack of 6,Amul,Fruits & Vegetables,Mango,Pack of 6,368.63,290.47,2022-02-20,Yes
+PR0032,Coca-Cola Banana Pack of 6,Coca-Cola,Fruits & Vegetables,Banana,Pack of 6,420.25,322.17,2023-05-24,Yes
+PR0033,Amul Tomato Pack of 6,Amul,Fruits & Vegetables,Tomato,Pack of 6,321.55,210.06,2022-03-21,Yes
+PR0034,Dove Mango 500 g,Dove,Fruits & Vegetables,Mango,500 g,105.82,84.44,2023-12-18,Yes
+PR0035,Britannia Tomato 500 g,Britannia,Fruits & Vegetables,Tomato,500 g,30.18,18.17,2023-11-04,Yes
+PR0036,FarmRoot Tomato Pack of 6,FarmRoot,Fruits & Vegetables,Tomato,Pack of 6,140.02,101.26,2024-03-29,Yes
+PR0037,Surf Excel Spinach 1 kg,Surf Excel,Fruits & Vegetables,Spinach,1 kg,423.87,246.33,2023-06-19,Yes
+PR0038,Tata Banana 1 kg,Tata,Fruits & Vegetables,Banana,1 kg,36.45,25.92,2023-12-09,Yes
+PR0039,Coca-Cola Spinach 1 L,Coca-Cola,Fruits & Vegetables,Spinach,1 L,280.67,193.12,2024-02-28,Yes
+PR0040,Britannia Potato 1 kg,Britannia,Fruits & Vegetables,Potato,1 kg,39.09,26.1,2024-11-30,Yes
+PR0041,Surf Excel Mango Pack of 2,Surf Excel,Fruits & Vegetables,Mango,Pack of 2,329.35,247.12,2025-10-05,Yes
+PR0042,Coca-Cola Banana 1 L,Coca-Cola,Fruits & Vegetables,Banana,1 L,50.09,36.53,2023-11-08,Yes
+PR0043,Coca-Cola Potato Pack of 2,Coca-Cola,Fruits & Vegetables,Potato,Pack of 2,384.65,286.31,2023-09-08,Yes
+PR0044,Haldiram's Potato Pack of 2,Haldiram's,Fruits & Vegetables,Potato,Pack of 2,195.61,128.84,2023-08-29,Yes
+PR0045,Amul Potato 500 g,Amul,Fruits & Vegetables,Potato,500 g,200.79,161.41,2025-10-19,Yes
+PR0046,Amul Spinach 500 ml,Amul,Fruits & Vegetables,Spinach,500 ml,264.72,174.62,2022-01-01,Yes
+PR0047,Haldiram's Tomato 500 g,Haldiram's,Fruits & Vegetables,Tomato,500 g,204.85,144.75,2025-09-02,Yes
+PR0048,Dove Tomato 1 L,Dove,Fruits & Vegetables,Tomato,1 L,210.13,127.7,2024-08-27,Yes
+PR0049,Amul Mango Pack of 2,Amul,Fruits & Vegetables,Mango,Pack of 2,56.46,38.91,2025-07-20,Yes
+PR0050,Coca-Cola Potato 200 g,Coca-Cola,Fruits & Vegetables,Potato,200 g,371.92,279.98,2025-10-09,Yes
+PR0051,Britannia Tomato Pack of 6,Britannia,Fruits & Vegetables,Tomato,Pack of 6,105.63,58.79,2023-05-17,Yes
+PR0052,Tata Onion Pack of 6,Tata,Fruits & Vegetables,Onion,Pack of 6,350.45,235.84,2025-07-13,Yes
+PR0053,Britannia Potato Pack of 2,Britannia,Fruits & Vegetables,Potato,Pack of 2,319.43,218.32,2023-05-15,Yes
+PR0054,DailyFresh Banana Pack of 6,DailyFresh,Fruits & Vegetables,Banana,Pack of 6,389.99,307.73,2024-05-20,Yes
+PR0055,Amul Banana Pack of 6,Amul,Fruits & Vegetables,Banana,Pack of 6,431.93,297.97,2022-04-13,Yes
+PR0056,Britannia Potato Pack of 6,Britannia,Fruits & Vegetables,Potato,Pack of 6,72.18,42.3,2024-08-09,Yes
+PR0057,Surf Excel Spinach 500 ml,Surf Excel,Fruits & Vegetables,Spinach,500 ml,276.04,222.63,2024-06-25,Yes
+PR0058,Surf Excel Potato 1 L,Surf Excel,Fruits & Vegetables,Potato,1 L,377.14,263.22,2022-11-22,Yes
+PR0059,Dove Spinach 1 L,Dove,Fruits & Vegetables,Spinach,1 L,131.45,81.07,2025-07-29,Yes
+PR0060,Surf Excel Tomato 1 L,Surf Excel,Fruits & Vegetables,Tomato,1 L,289.5,180.69,2022-06-08,Yes
+PR0061,Haldiram's Spinach 500 g,Haldiram's,Fruits & Vegetables,Spinach,500 g,136.84,87.07,2025-01-11,Yes
+PR0062,Amul Apple 500 g,Amul,Fruits & Vegetables,Apple,500 g,119.44,88.07,2025-12-17,Yes
+PR0063,FarmRoot Banana 1 L,FarmRoot,Fruits & Vegetables,Banana,1 L,195.27,136.01,2024-05-01,Yes
+PR0064,Britannia Milk Pack of 6,Britannia,Dairy & Breakfast,Milk,Pack of 6,200.66,159.39,2025-04-11,Yes
+PR0065,DailyFresh Eggs Pack of 6,DailyFresh,Dairy & Breakfast,Eggs,Pack of 6,398.68,281.24,2024-09-03,Yes
+PR0066,Coca-Cola Milk 1 kg,Coca-Cola,Dairy & Breakfast,Milk,1 kg,343.99,268.46,2024-05-08,Yes
+PR0067,Surf Excel Bread Pack of 6,Surf Excel,Dairy & Breakfast,Bread,Pack of 6,279.4,170.31,2023-03-26,Yes
+PR0068,Nestle Paneer 1 L,Nestle,Dairy & Breakfast,Paneer,1 L,32.48,20.81,2025-10-22,Yes
+PR0069,Nestle Cheese Pack of 2,Nestle,Dairy & Breakfast,Cheese,Pack of 2,90.97,61.51,2022-09-19,Yes
+PR0070,Surf Excel Bread 200 g,Surf Excel,Dairy & Breakfast,Bread,200 g,409.98,291.01,2025-09-19,Yes
+PR0071,FarmRoot Milk Pack of 2,FarmRoot,Dairy & Breakfast,Milk,Pack of 2,204.3,160.18,2023-01-08,Yes
+PR0072,Haldiram's Milk 1 L,Haldiram's,Dairy & Breakfast,Milk,1 L,160.76,108.15,2023-11-23,Yes
+PR0073,Nestle Cheese 1 kg,Nestle,Dairy & Breakfast,Cheese,1 kg,343.36,265.97,2023-06-01,Yes
+PR0074,FarmRoot Cheese 1 L,FarmRoot,Dairy & Breakfast,Cheese,1 L,28.33,19.71,2023-12-18,Yes
+PR0075,FarmRoot Curd Pack of 6,FarmRoot,Dairy & Breakfast,Curd,Pack of 6,431.63,242.09,2022-03-05,Yes
+PR0076,Britannia Curd Pack of 6,Britannia,Dairy & Breakfast,Curd,Pack of 6,28.76,17.0,2022-09-16,Yes
+PR0077,FarmRoot Butter 500 ml,FarmRoot,Dairy & Breakfast,Butter,500 ml,427.54,288.83,2023-06-09,Yes
+PR0078,Coca-Cola Cheese 500 g,Coca-Cola,Dairy & Breakfast,Cheese,500 g,280.53,227.29,2026-01-11,Yes
+PR0079,Amul Milk 1 kg,Amul,Dairy & Breakfast,Milk,1 kg,66.48,37.02,2023-10-01,Yes
+PR0080,Nestle Bread 1 L,Nestle,Dairy & Breakfast,Bread,1 L,424.83,256.41,2025-04-27,Yes
+PR0081,Britannia Eggs 200 g,Britannia,Dairy & Breakfast,Eggs,200 g,319.79,201.92,2025-11-02,Yes
+PR0082,FarmRoot Bread Pack of 6,FarmRoot,Dairy & Breakfast,Bread,Pack of 6,443.05,337.3,2023-12-13,Yes
+PR0083,Nestle Bread Pack of 2,,Dairy & Breakfast,Bread,Pack of 2,179.35,123.14,2023-11-30,Yes
+PR0084,Nestle Milk Pack of 6,Nestle,Dairy & Breakfast,Milk,Pack of 6,230.79,153.95,2024-01-12,Yes
+PR0085,Dove Eggs Pack of 2,Dove,Dairy & Breakfast,Eggs,Pack of 2,85.79,51.26,2024-12-04,Yes
+PR0086,Haldiram's Eggs 500 ml,Haldiram's,Dairy & Breakfast,Eggs,500 ml,367.53,255.55,2024-09-17,Yes
+PR0087,Nestle Butter Pack of 6,Nestle,Dairy & Breakfast,Butter,Pack of 6,334.34,208.12,2023-05-18,Yes
+PR0088,FarmRoot Cheese 1 kg,FarmRoot,Dairy & Breakfast,Cheese,1 kg,399.1,245.78,2024-08-09,Yes
+PR0089,Tata Bread Pack of 2,Tata,Dairy & Breakfast,Bread,Pack of 2,182.97,102.05,2023-10-28,Yes
+PR0090,Dove Curd 500 g,Dove,Dairy & Breakfast,Curd,500 g,172.57,106.95,2023-07-27,Yes
+PR0091,Haldiram's Bread 500 ml,Haldiram's,Dairy & Breakfast,Bread,500 ml,24.36,19.63,2022-06-25,Yes
+PR0092,Nestle Curd 1 L,Nestle,Dairy & Breakfast,Curd,1 L,258.73,159.09,2024-09-02,Yes
+PR0093,Dove Eggs 1 L,Dove,Dairy & Breakfast,Eggs,1 L,360.96,207.6,2023-03-30,Yes
+PR0094,Britannia Butter 1 kg,Britannia,Dairy & Breakfast,Butter,1 kg,305.5,198.46,2025-02-07,Yes
+PR0095,Coca-Cola Bread 1 L,Coca-Cola,Dairy & Breakfast,Bread,1 L,448.55,313.36,2023-12-22,Yes
+PR0096,Dove Eggs 1 kg,Dove,Dairy & Breakfast,Eggs,1 kg,151.85,92.97,2026-01-17,Yes
+PR0097,Coca-Cola Curd 200 g,Coca-Cola,Dairy & Breakfast,Curd,200 g,339.44,273.84,2025-11-14,Yes
+PR0098,Britannia Curd 500 g,Britannia,Dairy & Breakfast,Curd,500 g,337.6,210.88,2025-04-22,Yes
+PR0099,Surf Excel Cheese 500 ml,Surf Excel,Dairy & Breakfast,Cheese,500 ml,141.69,81.78,2023-02-02,Yes
+PR0100,Britannia Paneer 1 kg,Britannia,Dairy & Breakfast,Paneer,1 kg,97.16,53.81,2024-12-29,Yes
+PR0101,Haldiram's Curd 200 g,Haldiram's,Dairy & Breakfast,Curd,200 g,438.95,307.0,2025-11-29,Yes
+PR0102,Dove Curd 200 g,Dove,Dairy & Breakfast,Curd,200 g,395.27,278.66,2024-08-19,Yes
+PR0103,Dove Butter 1 kg,Dove,Dairy & Breakfast,Butter,1 kg,99.28,55.98,2024-09-05,Yes
+PR0104,FarmRoot Milk 1 L,FarmRoot,Dairy & Breakfast,Milk,1 L,231.45,163.36,2025-11-06,Yes
+PR0105,Amul Milk 500 g,Amul,Dairy & Breakfast,Milk,500 g,368.79,297.34,2022-06-24,Yes
+PR0106,FarmRoot Curd 500 ml,,Dairy & Breakfast,Curd,500 ml,348.71,248.88,2025-06-20,Yes
+PR0107,Surf Excel Curd 1 L,Surf Excel,Dairy & Breakfast,Curd,1 L,213.72,143.09,2025-04-20,Yes
+PR0108,Haldiram's Butter 500 ml,Haldiram's,Dairy & Breakfast,Butter,500 ml,287.04,205.12,2022-07-23,Yes
+PR0109,Britannia Cheese Pack of 2,Britannia,Dairy & Breakfast,Cheese,Pack of 2,110.74,80.65,2022-11-18,Yes
+PR0110,Amul Curd 500 ml,Amul,Dairy & Breakfast,Curd,500 ml,52.28,28.79,2024-07-11,Yes
+PR0111,Tata Eggs 1 L,Tata,Dairy & Breakfast,Eggs,1 L,145.24,88.96,2025-12-18,Yes
+PR0112,Dove Paneer 200 g,Dove,Dairy & Breakfast,Paneer,200 g,315.58,252.29,2025-07-04,Yes
+PR0113,Britannia Bread 1 L,Britannia,Dairy & Breakfast,Bread,1 L,69.35,42.35,2022-11-02,Yes
+PR0114,Amul Paneer 200 g,Amul,Dairy & Breakfast,Paneer,200 g,45.64,34.87,2025-05-03,Yes
+PR0115,Tata Eggs 1 kg,Tata,Dairy & Breakfast,Eggs,1 kg,208.84,141.29,2023-09-15,Yes
+PR0116,Nestle Eggs 1 kg,Nestle,Dairy & Breakfast,Eggs,1 kg,235.2,160.72,2022-06-14,Yes
+PR0117,DailyFresh Bread 1 L,DailyFresh,Dairy & Breakfast,Bread,1 L,335.85,239.46,2022-02-22,Yes
+PR0118,Britannia Milk Pack of 2,Britannia,Dairy & Breakfast,Milk,Pack of 2,379.46,267.63,2022-02-12,Yes
+PR0119,Haldiram's Cheese 500 ml,Haldiram's,Dairy & Breakfast,Cheese,500 ml,37.3,28.13,2024-08-21,Yes
+PR0120,Dove Bread 1 kg,Dove,Dairy & Breakfast,Bread,1 kg,98.04,69.42,2025-07-24,Yes
+PR0121,Dove Cheese 200 g,Dove,Dairy & Breakfast,Cheese,200 g,222.1,146.64,2023-10-20,Yes
+PR0122,FarmRoot Eggs Pack of 6,FarmRoot,Dairy & Breakfast,Eggs,Pack of 6,89.15,58.94,2024-10-11,Yes
+PR0123,Nestle Paneer Pack of 6,Nestle,Dairy & Breakfast,Paneer,Pack of 6,347.01,194.29,2022-06-30,Yes
+PR0124,Haldiram's Paneer 1 kg,Haldiram's,Dairy & Breakfast,Paneer,1 kg,69.85,52.99,2024-11-19,Yes
+PR0125,DailyFresh Cheese Pack of 2,DailyFresh,Dairy & Breakfast,Cheese,Pack of 2,393.83,265.73,2022-04-22,Yes
+PR0126,Surf Excel Curd 1 kg,Surf Excel,Dairy & Breakfast,Curd,1 kg,287.73,196.98,2024-06-24,Yes
+PR0127,Britannia Chips 1 kg,Britannia,Snacks & Munchies,Chips,1 kg,256.16,205.05,2024-06-16,No
+PR0128,Dove Nuts 200 g,Dove,Snacks & Munchies,Nuts,200 g,32.41,23.34,2023-05-06,No
+PR0129,Amul Nuts 1 kg,Amul,Snacks & Munchies,Nuts,1 kg,256.86,179.57,2022-07-10,No
+PR0130,FarmRoot Namkeen 1 L,FarmRoot,Snacks & Munchies,Namkeen,1 L,427.24,309.7,2022-11-12,No
+PR0131,Haldiram's Chocolate 500 ml,Haldiram's,Snacks & Munchies,Chocolate,500 ml,323.33,214.1,2024-09-15,No
+PR0132,Britannia Chocolate 1 L,Britannia,Snacks & Munchies,Chocolate,1 L,257.04,167.99,2025-05-12,No
+PR0133,Amul Popcorn Pack of 6,Amul,Snacks & Munchies,Popcorn,Pack of 6,50.02,37.95,2024-04-29,No
+PR0134,Surf Excel Biscuits 1 kg,Surf Excel,Snacks & Munchies,Biscuits,1 kg,372.84,233.53,2023-09-04,No
+PR0135,Tata Popcorn Pack of 2,Tata,Snacks & Munchies,Popcorn,Pack of 2,230.55,136.05,2025-01-08,No
+PR0136,Coca-Cola Chocolate 1 kg,Coca-Cola,Snacks & Munchies,Chocolate,1 kg,257.32,179.28,2024-07-21,No
+PR0137,Britannia Biscuits Pack of 2,Britannia,Snacks & Munchies,Biscuits,Pack of 2,122.69,80.17,2024-04-21,No
+PR0138,Coca-Cola Chips Pack of 2,Coca-Cola,Snacks & Munchies,Chips,Pack of 2,223.38,177.95,2024-02-20,No
+PR0139,Amul Chocolate 1 L,Amul,Snacks & Munchies,Chocolate,1 L,434.87,254.0,2025-04-23,No
+PR0140,FarmRoot Biscuits Pack of 6,FarmRoot,Snacks & Munchies,Biscuits,Pack of 6,383.37,221.17,2024-07-24,No
+PR0141,Amul Chips 1 L,Amul,Snacks & Munchies,Chips,1 L,394.5,320.29,2022-06-03,No
+PR0142,Haldiram's Chocolate 1 kg,Haldiram's,Snacks & Munchies,Chocolate,1 kg,288.0,189.31,2022-06-14,No
+PR0143,Surf Excel Biscuits 1 L,Surf Excel,Snacks & Munchies,Biscuits,1 L,430.28,309.47,2024-09-26,No
+PR0144,DailyFresh Popcorn 500 ml,DailyFresh,Snacks & Munchies,Popcorn,500 ml,49.42,35.6,2023-08-12,No
+PR0145,FarmRoot Namkeen 1 L,FarmRoot,Snacks & Munchies,Namkeen,1 L,440.69,332.85,2025-12-12,No
+PR0146,Dove Chips 500 g,Dove,Snacks & Munchies,Chips,500 g,318.42,252.8,2022-04-05,No
+PR0147,DailyFresh Biscuits 1 kg,DailyFresh,Snacks & Munchies,Biscuits,1 kg,174.14,116.03,2023-05-16,No
+PR0148,Nestle Popcorn 500 ml,Nestle,Snacks & Munchies,Popcorn,500 ml,313.17,187.47,2022-12-25,No
+PR0149,Tata Chips Pack of 6,Tata,Snacks & Munchies,Chips,Pack of 6,184.49,135.5,2024-10-16,No
+PR0150,Amul Popcorn 500 g,Amul,Snacks & Munchies,Popcorn,500 g,218.29,135.03,2023-06-07,No
+PR0151,DailyFresh Nuts Pack of 6,DailyFresh,Snacks & Munchies,Nuts,Pack of 6,220.06,138.12,2025-01-24,No
+PR0152,FarmRoot Namkeen 1 L,FarmRoot,Snacks & Munchies,Namkeen,1 L,426.45,348.27,2023-09-05,No
+PR0153,Nestle Nuts Pack of 2,Nestle,Snacks & Munchies,Nuts,Pack of 2,127.54,99.26,2023-02-12,No
+PR0154,Dove Chocolate 200 g,Dove,Snacks & Munchies,Chocolate,200 g,122.0,85.94,2025-03-23,No
+PR0155,Haldiram's Biscuits 200 g,Haldiram's,Snacks & Munchies,Biscuits,200 g,440.52,320.58,2023-07-17,No
+PR0156,Tata Chips Pack of 6,Tata,Snacks & Munchies,Chips,Pack of 6,314.89,236.5,2022-04-11,No
+PR0157,Dove Popcorn Pack of 6,Dove,Snacks & Munchies,Popcorn,Pack of 6,408.79,256.42,2023-04-17,No
+PR0158,Coca-Cola Popcorn 500 g,Coca-Cola,Snacks & Munchies,Popcorn,500 g,293.75,210.81,2025-10-20,No
+PR0159,Amul Nuts Pack of 2,Amul,Snacks & Munchies,Nuts,Pack of 2,61.78,44.45,2022-03-22,No
+PR0160,Dove Biscuits 200 g,Dove,Snacks & Munchies,Biscuits,200 g,269.22,201.31,2022-07-04,No
+PR0161,Coca-Cola Biscuits Pack of 2,Coca-Cola,Snacks & Munchies,Biscuits,Pack of 2,198.67,120.04,2025-01-09,No
+PR0162,Surf Excel Biscuits 500 ml,Surf Excel,Snacks & Munchies,Biscuits,500 ml,412.8,319.6,2023-06-11,No
+PR0163,Haldiram's Chocolate Pack of 2,Haldiram's,Snacks & Munchies,Chocolate,Pack of 2,394.27,302.46,2024-08-17,No
+PR0164,Amul Chips Pack of 6,Amul,Snacks & Munchies,Chips,Pack of 6,435.6,340.74,2026-01-23,No
+PR0165,Nestle Nuts Pack of 6,Nestle,Snacks & Munchies,Nuts,Pack of 6,365.97,237.43,2024-03-19,No
+PR0166,Haldiram's Chips 500 ml,Haldiram's,Snacks & Munchies,Chips,500 ml,73.14,47.51,2025-10-08,No
+PR0167,Tata Biscuits 1 L,Tata,Snacks & Munchies,Biscuits,1 L,373.64,300.36,2022-08-10,No
+PR0168,Britannia Nuts 1 L,Britannia,Snacks & Munchies,Nuts,1 L,30.76,24.26,2025-02-23,No
+PR0169,Tata Biscuits 500 g,Tata,Snacks & Munchies,Biscuits,500 g,298.49,215.38,2024-08-08,No
+PR0170,Haldiram's Nuts Pack of 2,Haldiram's,Snacks & Munchies,Nuts,Pack of 2,195.57,114.94,2022-03-18,No
+PR0171,Dove Biscuits 200 g,Dove,Snacks & Munchies,Biscuits,200 g,61.79,48.79,2022-10-05,No
+PR0172,Dove Chocolate 1 kg,Dove,Snacks & Munchies,Chocolate,1 kg,308.31,231.43,2025-01-11,No
+PR0173,Tata Chocolate Pack of 2,Tata,Snacks & Munchies,Chocolate,Pack of 2,332.44,262.32,2025-09-03,No
+PR0174,Dove Chips 500 ml,Dove,Snacks & Munchies,Chips,500 ml,195.49,157.74,2022-03-09,No
+PR0175,Coca-Cola Nuts 500 g,Coca-Cola,Snacks & Munchies,Nuts,500 g,210.65,169.92,2024-01-13,No
+PR0176,Coca-Cola Chips 500 ml,Coca-Cola,Snacks & Munchies,Chips,500 ml,407.73,295.24,2022-05-05,No
+PR0177,Haldiram's Chocolate 500 g,Haldiram's,Snacks & Munchies,Chocolate,500 g,436.33,351.78,2024-07-20,No
+PR0178,Britannia Chips Pack of 2,Britannia,Snacks & Munchies,Chips,Pack of 2,294.98,239.58,2022-04-14,No
+PR0179,Britannia Biscuits 500 g,Britannia,Snacks & Munchies,Biscuits,500 g,358.4,216.98,2025-02-09,No
+PR0180,Tata Namkeen 500 g,Tata,Snacks & Munchies,Namkeen,500 g,369.61,226.54,2022-10-30,No
+PR0181,DailyFresh Popcorn 1 kg,DailyFresh,Snacks & Munchies,Popcorn,1 kg,389.11,229.21,2022-09-24,No
+PR0182,Haldiram's Popcorn Pack of 6,Haldiram's,Snacks & Munchies,Popcorn,Pack of 6,95.03,69.23,2022-02-22,No
+PR0183,DailyFresh Namkeen 1 kg,DailyFresh,Snacks & Munchies,Namkeen,1 kg,359.69,220.94,2023-10-26,No
+PR0184,Amul Chips 1 kg,Amul,Snacks & Munchies,Chips,1 kg,42.53,31.91,2024-12-13,No
+PR0185,FarmRoot Chips 1 L,FarmRoot,Snacks & Munchies,Chips,1 L,212.76,137.82,2025-04-30,No
+PR0186,Dove Chips 500 ml,Dove,Snacks & Munchies,Chips,500 ml,115.27,82.54,2026-01-29,No
+PR0187,Surf Excel Nuts 1 kg,Surf Excel,Snacks & Munchies,Nuts,1 kg,216.96,175.8,2022-05-05,No
+PR0188,Nestle Chocolate 1 L,Nestle,Snacks & Munchies,Chocolate,1 L,315.02,214.96,2024-06-27,No
+PR0189,FarmRoot Chips 1 kg,FarmRoot,Snacks & Munchies,Chips,1 kg,281.57,159.86,2023-07-18,No
+PR0190,Tata Coffee 500 ml,Tata,Beverages,Coffee,500 ml,326.23,212.98,2025-05-08,No
+PR0191,Haldiram's Coffee 1 L,Haldiram's,Beverages,Coffee,1 L,237.39,158.14,2025-12-08,No
+PR0192,Surf Excel Water Pack of 2,Surf Excel,Beverages,Water,Pack of 2,392.16,261.23,2023-04-13,No
+PR0193,Coca-Cola Tea Pack of 6,Coca-Cola,Beverages,Tea,Pack of 6,215.0,142.4,2022-07-14,No
+PR0194,Nestle Soft Drink 1 kg,Nestle,Beverages,Soft Drink,1 kg,306.0,199.22,2022-11-09,No
+PR0195,Dove Energy Drink 200 g,Dove,Beverages,Energy Drink,200 g,59.23,33.94,2024-06-03,No
+PR0196,Coca-Cola Water Pack of 6,Coca-Cola,Beverages,Water,Pack of 6,75.95,43.0,2025-02-24,No
+PR0197,Coca-Cola Coffee Pack of 2,Coca-Cola,Beverages,Coffee,Pack of 2,72.56,46.84,2025-09-24,No
+PR0198,DailyFresh Tea 1 kg,DailyFresh,Beverages,Tea,1 kg,278.18,179.41,2025-03-29,No
+PR0199,Britannia Coffee 500 g,Britannia,Beverages,Coffee,500 g,302.4,184.63,2022-08-10,No
+PR0200,Surf Excel Soft Drink 1 kg,Surf Excel,Beverages,Soft Drink,1 kg,69.4,43.39,2023-04-09,No
+PR0201,Surf Excel Tea Pack of 6,Surf Excel,Beverages,Tea,Pack of 6,371.92,266.17,2025-08-09,No
+PR0202,DailyFresh Coffee 500 ml,DailyFresh,Beverages,Coffee,500 ml,419.51,324.68,2023-07-02,No
+PR0203,Amul Water 1 kg,Amul,Beverages,Water,1 kg,322.16,204.06,2023-11-27,No
+PR0204,DailyFresh Soft Drink 500 g,DailyFresh,Beverages,Soft Drink,500 g,394.04,276.97,2024-03-31,No
+PR0205,Amul Water Pack of 2,Amul,Beverages,Water,Pack of 2,292.26,163.16,2024-12-22,No
+PR0206,Nestle Juice 1 L,Nestle,Beverages,Juice,1 L,215.07,127.43,2023-10-01,No
+PR0207,Coca-Cola Energy Drink Pack of 6,Coca-Cola,Beverages,Energy Drink,Pack of 6,424.81,302.03,2022-04-18,No
+PR0208,Amul Juice Pack of 6,Amul,Beverages,Juice,Pack of 6,285.67,209.1,2023-07-12,No
+PR0209,Nestle Tea 1 L,Nestle,Beverages,Tea,1 L,281.04,186.0,2023-03-18,No
+PR0210,FarmRoot Coffee 1 kg,FarmRoot,Beverages,Coffee,1 kg,204.86,128.34,2025-10-21,No
+PR0211,Dove Coffee 500 ml,Dove,Beverages,Coffee,500 ml,306.87,172.54,2024-03-20,No
+PR0212,DailyFresh Coffee 200 g,DailyFresh,Beverages,Coffee,200 g,107.9,86.89,2022-10-09,No
+PR0213,Haldiram's Soft Drink 1 kg,Haldiram's,Beverages,Soft Drink,1 kg,71.59,48.99,2024-05-31,No
+PR0214,Amul Juice 1 L,Amul,Beverages,Juice,1 L,249.01,152.43,2025-02-18,No
+PR0215,Coca-Cola Energy Drink 200 g,Coca-Cola,Beverages,Energy Drink,200 g,190.74,143.12,2024-06-12,No
+PR0216,Dove Water 200 g,Dove,Beverages,Water,200 g,390.71,275.63,2025-03-20,No
+PR0217,Nestle Tea 1 kg,Nestle,Beverages,Tea,1 kg,69.52,38.63,2023-10-28,No
+PR0218,Tata Juice 1 L,Tata,Beverages,Juice,1 L,377.77,301.59,2022-06-30,No
+PR0219,FarmRoot Tea 500 g,FarmRoot,Beverages,Tea,500 g,207.34,136.45,2022-06-11,No
+PR0220,Haldiram's Tea Pack of 2,Haldiram's,Beverages,Tea,Pack of 2,165.99,106.22,2022-12-11,No
+PR0221,Surf Excel Water Pack of 2,Surf Excel,Beverages,Water,Pack of 2,69.03,47.47,2023-12-17,No
+PR0222,Amul Soft Drink 500 g,AMUL,Beverages,Soft Drink,500 g,64.21,39.75,2022-12-22,No
+PR0223,Amul Coffee Pack of 6,Amul,Beverages,Coffee,Pack of 6,346.44,197.59,2025-07-10,No
+PR0224,Dove Tea Pack of 6,Dove,Beverages,Tea,Pack of 6,262.41,185.38,2025-10-26,No
+PR0225,Tata Coffee 1 kg,Tata,Beverages,Coffee,1 kg,391.63,281.72,2022-11-06,No
+PR0226,FarmRoot Tea 1 L,FarmRoot,Beverages,Tea,1 L,210.15,132.76,2023-07-17,No
+PR0227,DailyFresh Coffee 1 kg,DailyFresh,Beverages,Coffee,1 kg,238.15,150.94,2024-07-14,No
+PR0228,DailyFresh Water 1 kg,DailyFresh,Beverages,Water,1 kg,377.63,215.52,2022-07-04,No
+PR0229,Tata Coffee 500 ml,Tata,Beverages,Coffee,500 ml,185.33,130.97,2022-03-26,No
+PR0230,Tata Tea Pack of 2,Tata,Beverages,Tea,Pack of 2,100.94,72.01,2024-10-23,No
+PR0231,DailyFresh Juice 1 L,DailyFresh,Beverages,Juice,1 L,64.51,51.14,2023-12-05,No
+PR0232,FarmRoot Energy Drink 500 ml,FarmRoot,Beverages,Energy Drink,500 ml,297.83,166.95,2025-12-20,No
+PR0233,Dove Tea 500 ml,Dove,Beverages,Tea,500 ml,244.78,145.12,2024-02-03,No
+PR0234,Nestle Soft Drink 1 L,Nestle,Beverages,Soft Drink,1 L,353.02,258.87,2022-04-18,No
+PR0235,Coca-Cola Energy Drink 200 g,Coca-Cola,Beverages,Energy Drink,200 g,161.77,113.34,2024-03-02,No
+PR0236,Haldiram's Soft Drink Pack of 2,Haldiram's,Beverages,Soft Drink,Pack of 2,386.17,312.95,2025-05-19,No
+PR0237,Coca-Cola Juice 200 g,Coca-Cola,Beverages,Juice,200 g,270.58,159.15,2023-12-18,No
+PR0238,Nestle Soft Drink 500 g,Nestle,Beverages,Soft Drink,500 g,275.87,221.6,2023-09-27,No
+PR0239,Nestle Coffee Pack of 2,Nestle,Beverages,Coffee,Pack of 2,360.41,277.36,2025-10-04,No
+PR0240,Surf Excel Energy Drink 200 g,Surf Excel,Beverages,Energy Drink,200 g,297.79,197.83,2024-01-12,No
+PR0241,Coca-Cola Water 1 kg,Coca-Cola,Beverages,Water,1 kg,97.51,59.27,2024-09-22,No
+PR0242,Britannia Juice 500 g,Britannia,Beverages,Juice,500 g,86.63,54.57,2022-07-27,No
+PR0243,Surf Excel Coffee Pack of 6,Surf Excel,Beverages,Coffee,Pack of 6,337.62,233.69,2025-09-17,No
+PR0244,Tata Soft Drink 500 g,Tata,Beverages,Soft Drink,500 g,276.82,163.78,2023-01-06,No
+PR0245,Tata Energy Drink Pack of 6,Tata,Beverages,Energy Drink,Pack of 6,408.14,303.95,2022-03-31,No
+PR0246,Coca-Cola Tea Pack of 2,Coca-Cola,Beverages,Tea,Pack of 2,329.42,267.42,2025-06-04,No
+PR0247,Dove Soft Drink 500 g,Dove,Beverages,Soft Drink,500 g,249.62,158.15,2024-08-18,No
+PR0248,Coca-Cola Juice Pack of 2,Coca-Cola,Beverages,Juice,Pack of 2,427.27,348.57,2024-08-03,No
+PR0249,Nestle Soft Drink 500 ml,Nestle,Beverages,Soft Drink,500 ml,246.81,200.14,2023-02-13,No
+PR0250,Amul Coffee Pack of 6,Amul,Beverages,Coffee,Pack of 6,127.5,92.2,2024-01-31,No
+PR0251,FarmRoot Coffee Pack of 2,FarmRoot,Beverages,Coffee,Pack of 2,383.73,299.24,2023-08-07,No
+PR0252,Amul Water 1 kg,Amul,Beverages,Water,1 kg,213.21,146.82,2024-06-14,No
+PR0253,Britannia Shampoo Pack of 6,Britannia,Personal Care,Shampoo,Pack of 6,213.99,137.89,2022-02-24,No
+PR0254,DailyFresh Face Wash 1 L,DailyFresh,Personal Care,Face Wash,1 L,235.86,144.74,2022-06-17,No
+PR0255,Britannia Toothpaste 200 g,Britannia,Personal Care,Toothpaste,200 g,157.03,90.57,2026-01-03,No
+PR0256,Coca-Cola Sanitizer Pack of 6,Coca-Cola,Personal Care,Sanitizer,Pack of 6,82.8,46.4,2024-08-25,No
+PR0257,Amul Sanitizer Pack of 6,Amul,Personal Care,Sanitizer,Pack of 6,323.38,217.03,2022-01-11,No
+PR0258,DailyFresh Shampoo 1 kg,DailyFresh,Personal Care,Shampoo,1 kg,112.73,66.55,2026-01-29,No
+PR0259,Surf Excel Lotion 1 L,Surf Excel,Personal Care,Lotion,1 L,67.81,42.57,2023-09-09,No
+PR0260,DailyFresh Shampoo 500 g,DailyFresh,Personal Care,Shampoo,500 g,200.52,153.27,2024-07-25,No
+PR0261,FarmRoot Shampoo Pack of 6,FarmRoot,Personal Care,Shampoo,Pack of 6,409.21,291.0,2022-02-03,No
+PR0262,Surf Excel Sanitizer 500 ml,Surf Excel,Personal Care,Sanitizer,500 ml,124.03,73.02,2024-05-29,No
+PR0263,Tata Shampoo 1 kg,Tata,Personal Care,Shampoo,1 kg,123.44,81.78,2025-09-22,No
+PR0264,FarmRoot Sanitizer 500 ml,FarmRoot,Personal Care,Sanitizer,500 ml,439.1,249.53,2024-12-13,No
+PR0265,Surf Excel Lotion Pack of 6,Surf Excel,Personal Care,Lotion,Pack of 6,444.98,311.32,2024-03-10,No
+PR0266,DailyFresh Face Wash Pack of 2,DailyFresh,Personal Care,Face Wash,Pack of 2,186.36,121.28,2022-02-03,No
+PR0267,FarmRoot Toothpaste 1 kg,FarmRoot,Personal Care,Toothpaste,1 kg,123.68,89.97,2022-08-01,No
+PR0268,Coca-Cola Lotion 500 g,Coca-Cola,Personal Care,Lotion,500 g,39.06,27.24,2025-08-09,No
+PR0269,Dove Soap Pack of 2,Dove,Personal Care,Soap,Pack of 2,225.77,135.28,2022-10-04,No
+PR0270,Dove Shampoo 200 g,Dove,Personal Care,Shampoo,200 g,146.18,82.13,2023-02-13,No
+PR0271,Coca-Cola Shampoo 1 kg,Coca-Cola,Personal Care,Shampoo,1 kg,241.61,197.41,2025-01-17,No
+PR0272,Haldiram's Face Wash 200 g,Haldiram's,Personal Care,Face Wash,200 g,343.92,206.9,2024-01-02,No
+PR0273,Coca-Cola Shampoo 1 kg,Coca-Cola,Personal Care,Shampoo,1 kg,73.52,47.74,2024-03-30,No
+PR0274,Dove Sanitizer 1 L,Dove,Personal Care,Sanitizer,1 L,165.79,99.55,2025-11-18,No
+PR0275,Coca-Cola Face Wash Pack of 6,Coca-Cola,Personal Care,Face Wash,Pack of 6,243.29,186.44,2026-01-29,No
+PR0276,FarmRoot Face Wash 1 L,FarmRoot,Personal Care,Face Wash,1 L,279.05,215.44,2025-01-22,No
+PR0277,Coca-Cola Toothpaste 200 g,Coca-Cola,Personal Care,Toothpaste,200 g,54.43,39.65,2023-09-20,No
+PR0278,Tata Face Wash Pack of 2,Tata,Personal Care,Face Wash,Pack of 2,203.23,149.63,2023-12-21,No
+PR0279,DailyFresh Face Wash Pack of 2,DailyFresh,Personal Care,Face Wash,Pack of 2,394.12,254.28,2024-06-09,No
+PR0280,DailyFresh Toothpaste 200 g,DailyFresh,Personal Care,Toothpaste,200 g,308.61,203.58,2024-11-16,No
+PR0281,Amul Sanitizer 200 g,Amul,Personal Care,Sanitizer,200 g,81.4,58.12,2024-06-16,No
+PR0282,Amul Shampoo 200 g,Amul,Personal Care,Shampoo,200 g,121.48,87.98,2024-01-12,No
+PR0283,Tata Face Wash 200 g,Tata,Personal Care,Face Wash,200 g,280.19,205.48,2024-01-30,No
+PR0284,Dove Toothpaste Pack of 6,Dove,Personal Care,Toothpaste,Pack of 6,53.06,31.16,2024-01-22,No
+PR0285,Coca-Cola Face Wash Pack of 2,Coca-Cola,Personal Care,Face Wash,Pack of 2,139.84,113.18,2022-02-23,No
+PR0286,Amul Sanitizer 1 L,Amul,Personal Care,Sanitizer,1 L,242.63,193.29,2022-08-30,No
+PR0287,Haldiram's Toothpaste Pack of 2,Haldiram's,Personal Care,Toothpaste,Pack of 2,211.9,173.55,2023-08-08,No
+PR0288,Dove Sanitizer 500 g,Dove,Personal Care,Sanitizer,500 g,72.73,56.75,2024-07-14,No
+PR0289,Dove Soap 200 g,Dove,Personal Care,Soap,200 g,368.52,298.96,2023-10-17,No
+PR0290,Coca-Cola Sanitizer Pack of 2,Coca-Cola,Personal Care,Sanitizer,Pack of 2,47.92,33.37,2023-09-07,No
+PR0291,Amul Soap Pack of 6,Amul,Personal Care,Soap,Pack of 6,175.44,107.11,2023-02-16,No
+PR0292,Britannia Soap Pack of 6,Britannia,Personal Care,Soap,Pack of 6,232.43,150.48,2025-03-18,No
+PR0293,Dove Toothpaste Pack of 6,Dove,Personal Care,Toothpaste,Pack of 6,442.7,259.0,2022-06-26,No
+PR0294,Haldiram's Shampoo 1 L,Haldiram's,Personal Care,Shampoo,1 L,449.83,334.72,2024-12-12,No
+PR0295,Nestle Face Wash Pack of 6,Nestle,Personal Care,Face Wash,Pack of 6,267.21,156.01,2023-10-12,No
+PR0296,FarmRoot Sanitizer 1 L,FarmRoot,Personal Care,Sanitizer,1 L,220.31,151.94,2022-09-20,No
+PR0297,Tata Lotion 500 g,Tata,Personal Care,Lotion,500 g,350.15,204.78,2024-10-26,No
+PR0298,FarmRoot Shampoo 500 ml,FarmRoot,Personal Care,Shampoo,500 ml,85.8,51.0,2023-10-23,No
+PR0299,Britannia Sanitizer 1 kg,Britannia,Personal Care,Sanitizer,1 kg,427.42,294.96,2023-08-05,No
+PR0300,Haldiram's Shampoo 500 g,Haldiram's,Personal Care,Shampoo,500 g,293.07,204.78,2022-09-14,No
+PR0301,Haldiram's Sanitizer 500 ml,Haldiram's,Personal Care,Sanitizer,500 ml,249.4,171.01,2022-12-12,No
+PR0302,Tata Lotion 500 g,Tata,Personal Care,Lotion,500 g,93.62,67.28,2025-05-24,No
+PR0303,Tata Toothpaste 200 g,Tata,Personal Care,Toothpaste,200 g,374.85,209.04,2022-04-04,No
+PR0304,Tata Sanitizer 1 kg,Tata,Personal Care,Sanitizer,1 kg,299.99,227.12,2024-05-03,No
+PR0305,DailyFresh Lotion 1 L,DailyFresh,Personal Care,Lotion,1 L,402.27,280.51,2025-08-07,No
+PR0306,Dove Toothpaste 500 g,Dove,Personal Care,Toothpaste,500 g,366.02,269.01,2023-09-02,No
+PR0307,FarmRoot Face Wash Pack of 2,FarmRoot,Personal Care,Face Wash,Pack of 2,45.76,30.6,2024-09-18,No
+PR0308,Britannia Face Wash 1 kg,Britannia,Personal Care,Face Wash,1 kg,280.86,178.18,2026-01-11,No
+PR0309,Coca-Cola Toothpaste 1 L,Coca-Cola,Personal Care,Toothpaste,1 L,76.23,49.55,2025-02-24,No
+PR0310,Coca-Cola Shampoo 500 g,Coca-Cola,Personal Care,Shampoo,500 g,220.58,137.25,2023-05-23,No
+PR0311,FarmRoot Soap 200 g,FarmRoot,Personal Care,Soap,200 g,144.79,94.65,2025-06-14,No
+PR0312,Britannia Face Wash Pack of 6,Britannia,Personal Care,Face Wash,Pack of 6,407.99,314.01,2025-03-29,No
+PR0313,Coca-Cola Sanitizer 500 g,Coca-Cola,Personal Care,Sanitizer,500 g,348.14,238.31,2024-11-20,No
+PR0314,Dove Face Wash 1 kg,Dove,Personal Care,Face Wash,1 kg,233.87,134.31,2024-03-16,No
+PR0315,Dove Lotion 500 g,Dove,Personal Care,Lotion,500 g,112.51,72.6,2022-04-14,No
+PR0316,Dove Floor Cleaner 500 ml,Dove,Household Essentials,Floor Cleaner,500 ml,399.41,290.23,2024-08-21,No
+PR0317,Surf Excel Floor Cleaner 200 g,Surf Excel,Household Essentials,Floor Cleaner,200 g,384.28,256.07,2023-06-26,No
+PR0318,Nestle Floor Cleaner 1 kg,Nestle,Household Essentials,Floor Cleaner,1 kg,39.45,22.24,2025-02-24,No
+PR0319,Coca-Cola Dishwash 500 ml,Coca-Cola,Household Essentials,Dishwash,500 ml,144.1,94.29,2024-07-11,No
+PR0320,Haldiram's Garbage Bags Pack of 6,Haldiram's,Household Essentials,Garbage Bags,Pack of 6,445.31,326.73,2022-09-01,No
+PR0321,FarmRoot Dishwash 1 L,FarmRoot,Household Essentials,Dishwash,1 L,180.48,147.35,2025-02-16,No
+PR0322,Amul Floor Cleaner 500 g,Amul,Household Essentials,Floor Cleaner,500 g,279.06,183.73,2022-03-24,No
+PR0323,DailyFresh Detergent 500 g,DailyFresh,Household Essentials,Detergent,500 g,326.84,250.71,2024-11-29,No
+PR0324,Amul Tissue 500 ml,Amul,Household Essentials,Tissue,500 ml,404.05,237.48,2025-06-09,No
+PR0325,Amul Floor Cleaner 1 L,Amul,Household Essentials,Floor Cleaner,1 L,445.96,334.3,2023-09-05,No
+PR0326,Coca-Cola Garbage Bags 500 ml,Coca-Cola,Household Essentials,Garbage Bags,500 ml,376.16,260.95,2025-12-22,No
+PR0327,Haldiram's Garbage Bags 1 L,Haldiram's,Household Essentials,Garbage Bags,1 L,370.77,240.8,2025-10-11,No
+PR0328,Nestle Detergent 500 ml,Nestle,Household Essentials,Detergent,500 ml,152.3,120.72,2025-11-10,No
+PR0329,Tata Detergent 1 L,Tata,Household Essentials,Detergent,1 L,134.18,97.55,2025-03-30,No
+PR0330,Britannia Garbage Bags Pack of 2,Britannia,Household Essentials,Garbage Bags,Pack of 2,42.08,28.6,2024-12-09,No
+PR0331,Nestle Garbage Bags 500 g,Nestle,Household Essentials,Garbage Bags,500 g,373.31,229.73,2025-03-18,No
+PR0332,Britannia Detergent 200 g,Britannia,Household Essentials,Detergent,200 g,209.65,139.01,2024-04-25,No
+PR0333,Nestle Dishwash 500 ml,Nestle,Household Essentials,Dishwash,500 ml,353.24,282.08,2026-01-29,No
+PR0334,Amul Detergent 500 ml,Amul,Household Essentials,Detergent,500 ml,109.16,69.62,2025-09-18,No
+PR0335,Surf Excel Tissue 1 L,Surf Excel,Household Essentials,Tissue,1 L,154.91,92.44,2024-12-27,No
+PR0336,Surf Excel Floor Cleaner 1 kg,Surf Excel,Household Essentials,Floor Cleaner,1 kg,310.62,243.61,2025-10-26,No
+PR0337,Tata Floor Cleaner 1 L,Tata,Household Essentials,Floor Cleaner,1 L,102.67,63.3,2025-02-16,No
+PR0338,Britannia Floor Cleaner 1 kg,Britannia,Household Essentials,Floor Cleaner,1 kg,351.6,260.3,2025-11-14,No
+PR0339,Coca-Cola Tissue 1 L,Coca-Cola,Household Essentials,Tissue,1 L,169.99,136.35,2026-01-17,No
+PR0340,Haldiram's Floor Cleaner 200 g,Haldiram's,Household Essentials,Floor Cleaner,200 g,266.6,185.73,2024-03-19,No
+PR0341,Amul Floor Cleaner 1 kg,Amul,Household Essentials,Floor Cleaner,1 kg,38.09,30.77,2022-06-11,No
+PR0342,Dove Floor Cleaner Pack of 2,Dove,Household Essentials,Floor Cleaner,Pack of 2,130.27,88.5,2023-02-18,No
+PR0343,Haldiram's Garbage Bags 500 ml,Haldiram's,Household Essentials,Garbage Bags,500 ml,319.35,187.48,2025-06-14,No
+PR0344,Britannia Garbage Bags 500 g,Britannia,Household Essentials,Garbage Bags,500 g,41.83,33.23,2023-04-08,No
+PR0345,DailyFresh Dishwash 200 g,DailyFresh,Household Essentials,Dishwash,200 g,197.72,147.04,2022-07-25,No
+PR0346,DailyFresh Dishwash 500 ml,DailyFresh,Household Essentials,Dishwash,500 ml,440.5,261.06,2025-08-30,No
+PR0347,Dove Tissue Pack of 2,Dove,Household Essentials,Tissue,Pack of 2,105.77,85.7,2023-10-20,No
+PR0348,DailyFresh Floor Cleaner Pack of 6,DailyFresh,Household Essentials,Floor Cleaner,Pack of 6,58.47,41.22,2024-12-31,No
+PR0349,Amul Detergent 1 L,Amul,Household Essentials,Detergent,1 L,399.37,238.61,2022-03-16,No
+PR0350,Dove Tissue 500 g,Dove,Household Essentials,Tissue,500 g,422.74,342.32,2023-08-16,No
+PR0351,DailyFresh Detergent 1 kg,DailyFresh,Household Essentials,Detergent,1 kg,264.22,152.98,2023-11-18,No
+PR0352,Dove Floor Cleaner Pack of 2,Dove,Household Essentials,Floor Cleaner,Pack of 2,253.62,173.31,2022-10-02,No
+PR0353,Dove Garbage Bags 1 kg,Dove,Household Essentials,Garbage Bags,1 kg,102.91,59.73,2022-11-29,No
+PR0354,Haldiram's Tissue Pack of 2,Haldiram's,Household Essentials,Tissue,Pack of 2,100.07,74.94,2023-08-28,No
+PR0355,Britannia Garbage Bags 500 g,Britannia,Household Essentials,Garbage Bags,500 g,282.71,204.25,2024-04-10,No
+PR0356,Surf Excel Tissue 1 kg,Surf Excel,Household Essentials,Tissue,1 kg,57.3,41.87,2023-01-14,No
+PR0357,Dove Dishwash 1 kg,Dove,Household Essentials,Dishwash,1 kg,422.4,233.1,2024-02-25,No
+PR0358,Dove Dishwash Pack of 6,Dove,Household Essentials,Dishwash,Pack of 6,134.81,86.14,2025-04-07,No
+PR0359,DailyFresh Garbage Bags 1 kg,DailyFresh,Household Essentials,Garbage Bags,1 kg,301.08,221.91,2022-05-08,No
+PR0360,Dove Detergent 1 kg,Dove,Household Essentials,Detergent,1 kg,88.68,65.2,2025-12-11,No
+PR0361,FarmRoot Floor Cleaner Pack of 2,FarmRoot,Household Essentials,Floor Cleaner,Pack of 2,413.94,260.64,2025-06-12,No
+PR0362,Britannia Dishwash 500 g,Britannia,Household Essentials,Dishwash,500 g,225.62,151.81,2025-05-25,No
+PR0363,Nestle Floor Cleaner Pack of 2,Nestle,Household Essentials,Floor Cleaner,Pack of 2,256.17,173.46,2025-01-05,No
+PR0364,Britannia Dishwash Pack of 2,Britannia,Household Essentials,Dishwash,Pack of 2,344.54,270.72,2022-06-17,No
+PR0365,Dove Garbage Bags 500 ml,Dove,Household Essentials,Garbage Bags,500 ml,322.62,184.24,2025-03-01,No
+PR0366,DailyFresh Detergent Pack of 6,DailyFresh,Household Essentials,Detergent,Pack of 6,255.49,175.39,2025-03-18,No
+PR0367,Amul Garbage Bags 500 g,Amul,Household Essentials,Garbage Bags,500 g,161.09,111.23,2022-08-27,No
+PR0368,Tata Dishwash 1 L,Tata,Household Essentials,Dishwash,1 L,59.1,40.65,2022-04-24,No
+PR0369,Amul Tissue 500 ml,Amul,Household Essentials,Tissue,500 ml,198.63,139.49,2025-02-18,No
+PR0370,Haldiram's Tissue Pack of 2,Haldiram's,Household Essentials,Tissue,Pack of 2,29.36,18.17,2022-01-07,No
+PR0371,Tata Dishwash 200 g,Tata,Household Essentials,Dishwash,200 g,39.47,25.38,2022-05-11,No
+PR0372,DailyFresh Garbage Bags 200 g,DailyFresh,Household Essentials,Garbage Bags,200 g,444.04,300.82,2023-08-11,No
+PR0373,Amul Tissue Pack of 6,Amul,Household Essentials,Tissue,Pack of 6,78.23,56.58,2026-02-02,No
+PR0374,Coca-Cola Tissue 1 L,Coca-Cola,Household Essentials,Tissue,1 L,212.87,169.79,2024-02-13,No
+PR0375,FarmRoot Tissue Pack of 2,FarmRoot,Household Essentials,Tissue,Pack of 2,434.58,341.64,2022-09-30,No
+PR0376,FarmRoot Floor Cleaner 500 g,FarmRoot,Household Essentials,Floor Cleaner,500 g,446.92,293.24,2022-09-18,No
+PR0377,DailyFresh Dishwash Pack of 6,DailyFresh,Household Essentials,Dishwash,Pack of 6,29.78,18.78,2025-10-11,No
+PR0378,Nestle Garbage Bags 500 ml,Nestle,Household Essentials,Garbage Bags,500 ml,183.09,112.05,2024-08-01,No
+PR0379,Amul Pasta 1 kg,Amul,Packaged Food,Pasta,1 kg,101.05,79.46,2022-08-20,No
+PR0380,Nestle Rice 500 ml,Nestle,Packaged Food,Rice,500 ml,349.4,275.54,2022-02-02,No
+PR0381,Britannia Atta 200 g,Britannia,Packaged Food,Atta,200 g,63.39,35.44,2025-05-09,No
+PR0382,DailyFresh Cooking Oil 500 g,DailyFresh,Packaged Food,Cooking Oil,500 g,338.43,222.89,2023-04-25,No
+PR0383,Britannia Dal Pack of 6,Britannia,Packaged Food,Dal,Pack of 6,391.4,221.23,2024-10-28,No
+PR0384,Britannia Pasta Pack of 6,Britannia,Packaged Food,Pasta,Pack of 6,414.05,292.13,2025-03-28,No
+PR0385,Coca-Cola Dal 500 g,Coca-Cola,Packaged Food,Dal,500 g,149.76,88.16,2025-09-14,No
+PR0386,Britannia Dal 1 L,Britannia,Packaged Food,Dal,1 L,149.22,84.53,2025-04-26,No
+PR0387,Amul Cooking Oil Pack of 2,Amul,Packaged Food,Cooking Oil,Pack of 2,311.86,218.33,2022-04-07,No
+PR0388,Nestle Pasta Pack of 6,Nestle,Packaged Food,Pasta,Pack of 6,245.52,181.19,2024-04-16,No
+PR0389,Haldiram's Atta 1 L,Haldiram's,Packaged Food,Atta,1 L,99.07,68.88,2023-05-09,No
+PR0390,Britannia Spices 1 kg,Britannia ,Packaged Food,Spices,1 kg,388.74,228.96,2024-08-06,No
+PR0391,Surf Excel Rice 1 L,Surf Excel,Packaged Food,Rice,1 L,436.15,305.51,2022-10-02,No
+PR0392,Britannia Noodles 1 kg,Britannia,Packaged Food,Noodles,1 kg,107.43,77.84,2024-07-10,No
+PR0393,Coca-Cola Spices 200 g,Coca-Cola,Packaged Food,Spices,200 g,250.32,193.73,2022-04-16,No
+PR0394,Nestle Pasta Pack of 2,Nestle,Packaged Food,Pasta,Pack of 2,280.14,157.07,2022-05-30,No
+PR0395,Tata Atta Pack of 2,Tata,Packaged Food,Atta,Pack of 2,308.72,187.89,2023-03-04,No
+PR0396,Coca-Cola Spices 1 kg,Coca-Cola,Packaged Food,Spices,1 kg,431.52,239.12,2023-01-25,No
+PR0397,FarmRoot Cooking Oil Pack of 2,FarmRoot,Packaged Food,Cooking Oil,Pack of 2,449.82,305.57,2023-05-12,No
+PR0398,Tata Cooking Oil Pack of 2,Tata,Packaged Food,Cooking Oil,Pack of 2,107.94,86.04,2025-02-04,No
+PR0399,Haldiram's Pasta 1 L,Haldiram's,Packaged Food,Pasta,1 L,220.49,159.89,2023-09-24,No
+PR0400,Coca-Cola Pasta 500 ml,Coca-Cola,Packaged Food,Pasta,500 ml,399.61,270.06,2026-01-19,No
+PR0401,Coca-Cola Noodles 500 g,Coca-Cola,Packaged Food,Noodles,500 g,179.4,118.72,2025-02-26,No
+PR0402,Britannia Spices Pack of 2,Britannia,Packaged Food,Spices,Pack of 2,82.75,51.34,2025-04-11,No
+PR0403,Nestle Dal 1 kg,Nestle,Packaged Food,Dal,1 kg,85.54,54.67,2024-02-17,No
+PR0404,Britannia Dal 1 L,Britannia,Packaged Food,Dal,1 L,256.78,206.64,2023-11-23,No
+PR0405,Dove Pasta Pack of 2,DOVE,Packaged Food,Pasta,Pack of 2,295.93,201.96,2022-12-11,No
+PR0406,Coca-Cola Cooking Oil 500 g,Coca-Cola,Packaged Food,Cooking Oil,500 g,80.18,55.93,2023-01-12,No
+PR0407,DailyFresh Dal 500 ml,DailyFresh,Packaged Food,Dal,500 ml,34.54,26.89,2025-09-30,No
+PR0408,DailyFresh Rice 1 L,DailyFresh,Packaged Food,Rice,1 L,79.12,56.99,2022-05-20,No
+PR0409,Amul Cooking Oil 200 g,Amul,Packaged Food,Cooking Oil,200 g,114.05,76.77,2022-05-04,No
+PR0410,Tata Dal 1 L,Tata,Packaged Food,Dal,1 L,303.49,168.21,2024-12-25,No
+PR0411,Nestle Dal 200 g,Nestle,Packaged Food,Dal,200 g,27.19,20.26,2025-01-02,No
+PR0412,DailyFresh Pasta 500 ml,DailyFresh,Packaged Food,Pasta,500 ml,369.66,270.59,2023-01-03,No
+PR0413,FarmRoot Rice 500 ml,FarmRoot,Packaged Food,Rice,500 ml,84.03,50.57,2024-12-14,No
+PR0414,Coca-Cola Pasta 1 kg,Coca-Cola,Packaged Food,Pasta,1 kg,361.82,206.72,2024-04-11,No
+PR0415,Tata Noodles 500 g,Tata,Packaged Food,Noodles,500 g,445.8,272.38,2025-11-01,No
+PR0416,FarmRoot Spices Pack of 2,FarmRoot,Packaged Food,Spices,Pack of 2,446.42,323.86,2022-03-06,No
+PR0417,Nestle Rice 1 L,Nestle,Packaged Food,Rice,1 L,182.18,123.61,2025-07-28,No
+PR0418,Amul Rice 200 g,Amul,Packaged Food,Rice,200 g,234.94,156.74,2023-11-10,No
+PR0419,FarmRoot Dal 500 ml,FarmRoot,Packaged Food,Dal,500 ml,415.24,254.14,2025-11-18,No
+PR0420,Dove Dal 1 kg,Dove,Packaged Food,Dal,1 kg,40.02,22.81,2023-07-29,No
+PR0421,Tata Dal Pack of 2,Tata,Packaged Food,Dal,Pack of 2,34.15,27.35,2023-10-07,No
+PR0422,Britannia Rice 500 ml,Britannia,Packaged Food,Rice,500 ml,82.0,63.27,2024-03-26,No
+PR0423,Haldiram's Rice 500 g,Haldiram's,Packaged Food,Rice,500 g,262.5,184.54,2024-03-07,No
+PR0424,Surf Excel Cooking Oil 1 kg,Surf Excel,Packaged Food,Cooking Oil,1 kg,185.05,138.74,2025-11-12,No
+PR0425,FarmRoot Cooking Oil 500 ml,FarmRoot,Packaged Food,Cooking Oil,500 ml,340.55,219.1,2022-07-20,No
+PR0426,Britannia Noodles Pack of 6,Britannia,Packaged Food,Noodles,Pack of 6,52.69,37.59,2025-06-11,No
+PR0427,Nestle Dal Pack of 6,Nestle,Packaged Food,Dal,Pack of 6,160.34,115.64,2024-07-11,No
+PR0428,Britannia Noodles 1 kg,Britannia,Packaged Food,Noodles,1 kg,257.81,167.93,2023-01-16,No
+PR0429,Tata Cooking Oil Pack of 2,Tata,Packaged Food,Cooking Oil,Pack of 2,183.43,139.13,2023-08-28,No
+PR0430,Britannia Spices Pack of 2,Britannia,Packaged Food,Spices,Pack of 2,51.61,32.12,2024-02-18,No
+PR0431,Amul Cooking Oil Pack of 2,Amul,Packaged Food,Cooking Oil,Pack of 2,187.54,121.41,2022-07-07,No
+PR0432,Haldiram's Rice 1 L,Haldiram's,Packaged Food,Rice,1 L,174.76,108.85,2022-09-29,No
+PR0433,Amul Rice 1 L,Amul,Packaged Food,Rice,1 L,213.0,149.05,2024-04-15,No
+PR0434,DailyFresh Rice 200 g,DailyFresh,Packaged Food,Rice,200 g,172.18,99.03,2025-05-09,No
+PR0435,Coca-Cola Spices Pack of 6,Coca-Cola,Packaged Food,Spices,Pack of 6,185.65,116.74,2024-03-05,No
+PR0436,FarmRoot Spices Pack of 2,FarmRoot,Packaged Food,Spices,Pack of 2,407.49,323.71,2023-05-13,No
+PR0437,Surf Excel Dal 500 g,Surf Excel,Packaged Food,Dal,500 g,314.69,187.48,2023-07-05,No
+PR0438,Haldiram's Pasta 1 L,Haldiram's,Packaged Food,Pasta,1 L,82.75,49.25,2023-07-20,No
+PR0439,Haldiram's Noodles 1 L,Haldiram's,Packaged Food,Noodles,1 L,356.55,230.87,2023-05-21,No
+PR0440,Dove Cooking Oil 500 ml,Dove,Packaged Food,Cooking Oil,500 ml,285.17,192.1,2022-10-05,No
+PR0441,DailyFresh Pasta 1 L,DailyFresh,Packaged Food,Pasta,1 L,162.85,116.84,2023-11-06,No
+PR0442,Coca-Cola Baby Lotion 1 L,Coca-Cola,Baby Care,Baby Lotion,1 L,370.65,289.87,2025-05-02,No
+PR0443,Haldiram's Baby Wipes 1 kg,Haldiram's,Baby Care,Baby Wipes,1 kg,279.38,206.11,2024-09-08,No
+PR0444,Amul Baby Food 1 L,Amul,Baby Care,Baby Food,1 L,436.55,274.46,2025-11-24,No
+PR0445,Tata Baby Lotion Pack of 6,Tata,Baby Care,Baby Lotion,Pack of 6,124.24,80.95,2024-03-15,No
+PR0446,FarmRoot Baby Food 500 ml,FarmRoot,Baby Care,Baby Food,500 ml,105.91,86.77,2023-01-04,No
+PR0447,Dove Diapers Pack of 2,Dove,Baby Care,Diapers,Pack of 2,110.15,84.31,2025-11-19,No
+PR0448,Nestle Diapers Pack of 2,Nestle,Baby Care,Diapers,Pack of 2,234.7,169.22,2023-05-11,No
+PR0449,Amul Baby Food Pack of 2,Amul,Baby Care,Baby Food,Pack of 2,201.95,131.63,2024-07-08,No
+PR0450,Tata Baby Lotion 1 L,Tata,Baby Care,Baby Lotion,1 L,249.78,199.66,2025-11-17,No
+PR0451,Surf Excel Baby Lotion 200 g,Surf Excel,Baby Care,Baby Lotion,200 g,360.01,232.95,2025-01-04,No
+PR0452,FarmRoot Diapers Pack of 6,FarmRoot,Baby Care,Diapers,Pack of 6,126.74,92.45,2022-12-07,No
+PR0453,Tata Diapers Pack of 2,Tata,Baby Care,Diapers,Pack of 2,311.31,204.81,2023-11-11,No
+PR0454,FarmRoot Baby Lotion 200 g,FarmRoot,Baby Care,Baby Lotion,200 g,62.4,38.06,2024-11-28,No
+PR0455,Dove Baby Wipes 1 kg,Dove,Baby Care,Baby Wipes,1 kg,188.19,142.75,2025-04-20,No
+PR0456,Coca-Cola Baby Wipes 200 g,Coca-Cola,Baby Care,Baby Wipes,200 g,227.59,143.33,2022-06-25,No
+PR0457,Amul Diapers 1 kg,Amul,Baby Care,Diapers,1 kg,154.11,103.71,2023-02-28,No
+PR0458,Coca-Cola Baby Lotion 1 L,Coca-Cola,Baby Care,Baby Lotion,1 L,61.98,46.17,2024-07-15,No
+PR0459,FarmRoot Baby Food 1 kg,FarmRoot,Baby Care,Baby Food,1 kg,39.21,29.09,2022-02-16,No
+PR0460,FarmRoot Baby Food Pack of 2,FarmRoot,Baby Care,Baby Food,Pack of 2,364.02,291.61,2023-05-15,No
+PR0461,Surf Excel Baby Wipes 500 g,Surf Excel,Baby Care,Baby Wipes,500 g,162.33,107.97,2024-08-04,No
+PR0462,Nestle Baby Wipes Pack of 2,Nestle,Baby Care,Baby Wipes,Pack of 2,99.31,71.79,2024-06-04,No
+PR0463,DailyFresh Baby Lotion Pack of 2,DailyFresh,Baby Care,Baby Lotion,Pack of 2,284.07,171.37,2025-04-27,No
+PR0464,Nestle Baby Lotion 200 g,Nestle,Baby Care,Baby Lotion,200 g,323.04,195.62,2025-12-12,No
+PR0465,Tata Diapers 200 g,Tata,Baby Care,Diapers,200 g,363.79,252.82,2024-01-20,No
+PR0466,Britannia Baby Food 1 L,Britannia,Baby Care,Baby Food,1 L,69.0,50.45,2024-09-29,No
+PR0467,Tata Baby Food 1 L,Tata,Baby Care,Baby Food,1 L,282.86,200.4,2023-12-14,No
+PR0468,Dove Baby Food 500 ml,Dove,Baby Care,Baby Food,500 ml,94.19,68.93,2023-09-02,No
+PR0469,Amul Diapers 1 kg,Amul,Baby Care,Diapers,1 kg,70.68,44.7,2023-01-10,No
+PR0470,Amul Baby Food 500 ml,Amul,Baby Care,Baby Food,500 ml,187.04,132.99,2025-03-23,No
+PR0471,Nestle Baby Lotion 500 g,Nestle,Baby Care,Baby Lotion,500 g,229.27,159.36,2025-08-14,No
+PR0472,Surf Excel Baby Wipes 500 g,Surf Excel,Baby Care,Baby Wipes,500 g,230.55,135.54,2023-10-07,No
+PR0473,Tata Baby Lotion 200 g,Tata,Baby Care,Baby Lotion,200 g,392.17,316.48,2024-09-19,No
+PR0474,Britannia Baby Wipes Pack of 6,Britannia,Baby Care,Baby Wipes,Pack of 6,185.1,129.87,2025-08-30,No
+PR0475,Nestle Baby Lotion Pack of 2,Nestle,Baby Care,Baby Lotion,Pack of 2,231.44,171.67,2024-06-28,No
+PR0476,Amul Baby Lotion 200 g,Amul,Baby Care,Baby Lotion,200 g,263.12,201.26,2023-03-28,No
+PR0477,DailyFresh Baby Food 1 kg,DailyFresh,Baby Care,Baby Food,1 kg,116.68,73.27,2024-07-25,No
+PR0478,Surf Excel Baby Lotion 500 ml,Surf Excel,Baby Care,Baby Lotion,500 ml,68.68,39.89,2025-01-17,No
+PR0479,Surf Excel Baby Food Pack of 6,Surf Excel,Baby Care,Baby Food,Pack of 6,345.42,260.86,2024-06-22,No
+PR0480,Nestle Baby Wipes 200 g,Nestle,Baby Care,Baby Wipes,200 g,336.48,244.45,2023-05-22,No
+PR0481,DailyFresh Baby Food 1 L,DailyFresh,Baby Care,Baby Food,1 L,133.01,104.12,2022-06-28,No
+PR0482,FarmRoot Baby Lotion Pack of 6,FarmRoot,Baby Care,Baby Lotion,Pack of 6,369.11,223.93,2025-04-19,No
+PR0483,Tata Baby Food Pack of 2,Tata,Baby Care,Baby Food,Pack of 2,204.11,146.22,2023-02-28,No
+PR0484,DailyFresh Baby Wipes 500 ml,DailyFresh,Baby Care,Baby Wipes,500 ml,170.85,106.93,2025-01-08,No
+PR0485,Coca-Cola Baby Wipes Pack of 2,Coca-Cola,Baby Care,Baby Wipes,Pack of 2,145.83,102.76,2024-11-19,No
+PR0486,Amul Diapers Pack of 6,Amul,Baby Care,Diapers,Pack of 6,357.85,285.59,2023-07-22,No
+PR0487,Amul Baby Wipes 500 g,Amul,Baby Care,Baby Wipes,500 g,82.88,52.79,2023-05-22,No
+PR0488,Dove Baby Lotion 500 g,Dove,Baby Care,Baby Lotion,500 g,268.29,167.02,2024-04-28,No
+PR0489,Dove Baby Lotion 200 g,Dove,Baby Care,Baby Lotion,200 g,292.46,230.35,2022-07-10,No
+PR0490,Surf Excel Baby Lotion Pack of 2,Surf Excel,Baby Care,Baby Lotion,Pack of 2,139.64,112.1,2024-01-26,No
+PR0491,Dove Baby Lotion 1 kg,Dove,Baby Care,Baby Lotion,1 kg,270.24,212.03,2026-02-09,No
+PR0492,Dove Diapers Pack of 2,Dove,Baby Care,Diapers,Pack of 2,305.58,197.62,2022-05-10,No
+PR0493,Britannia Baby Lotion 1 L,Britannia,Baby Care,Baby Lotion,1 L,374.68,256.12,2023-10-24,No
+PR0494,Coca-Cola Baby Food 500 ml,Coca-Cola,Baby Care,Baby Food,500 ml,268.51,188.72,2024-09-20,No
+PR0495,DailyFresh Baby Food 200 g,DailyFresh,Baby Care,Baby Food,200 g,62.82,47.85,2024-07-30,No
+PR0496,FarmRoot Diapers Pack of 6,FarmRoot,Baby Care,Diapers,Pack of 6,87.93,59.2,2024-05-26,No
+PR0497,Amul Baby Wipes Pack of 2,Amul,Baby Care,Baby Wipes,Pack of 2,149.8,117.76,2023-07-16,No
+PR0498,Coca-Cola Diapers 1 kg,Coca-Cola,Baby Care,Diapers,1 kg,55.44,40.44,2025-08-21,No
+PR0499,DailyFresh Baby Wipes 1 L,DailyFresh,Baby Care,Baby Wipes,1 L,289.01,215.61,2023-04-25,No
+PR0500,FarmRoot Baby Lotion Pack of 2,FarmRoot,Baby Care,Baby Lotion,Pack of 2,60.93,37.02,2022-06-09,No
+PR0501,Tata Baby Wipes 500 g,Tata,Baby Care,Baby Wipes,500 g,243.36,163.09,2022-01-17,No
+PR0502,FarmRoot Baby Food Pack of 6,FarmRoot,Baby Care,Baby Food,Pack of 6,201.59,118.07,2022-05-26,No
+PR0503,Nestle Baby Wipes 200 g,Nestle,Baby Care,Baby Wipes,200 g,334.23,193.07,2023-10-04,No
+PR0504,Haldiram's Baby Food 500 g,Haldiram's,Baby Care,Baby Food,500 g,184.57,142.05,2022-09-30,No

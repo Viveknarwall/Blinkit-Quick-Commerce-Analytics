@@ -1,0 +1,51 @@
+store_id,store_name,city,zone,store_type,store_open_date,store_manager,is_active
+ST001,Rohini Dark Store 1,Delhi,Rohini,Dark Store,2022-07-18,Aarti Patil,Yes
+ST002,Sector 56 Dark Store 1,Gurugram,Sector 56,Dark Store,2021-07-29,Ananya Patel,Yes
+ST003,Indirapuram Dark Store 1,Noida,Indirapuram,Dark Store,2021-03-03,Isha Shah,Yes
+ST004,Vaishali Nagar Dark Store 1,Jaipur,Vaishali Nagar,Dark Store,2023-11-01,Amit Menon,Yes
+ST005,Powai Dark Store 1,Mumbai,Powai,Micro Fulfilment Centre,2022-03-28,Rahul Pawar,No
+ST006,Viman Nagar Dark Store 1,Pune,Viman Nagar,Dark Store,2021-11-23,Komal Yadav,No
+ST007,Koramangala Dark Store 1,Bengaluru,Koramangala,Micro Fulfilment Centre,2021-11-15,Avni Malhotra,Yes
+ST008,Kukatpally Dark Store 1,Hyderabad,Kukatpally,Dark Store,2021-07-09,Vikram Saxena,No
+ST009,Velachery Dark Store 1,Chennai,Velachery,Micro Fulfilment Centre,2022-12-06,Arjun Pawar,Yes
+ST010,Salt Lake Dark Store 1,Kolkata,Salt Lake,Micro Fulfilment Centre,2024-01-04,Rohan Menon,Yes
+ST011,Karol Bagh Dark Store 2,Delhi,Karol Bagh,Dark Store,2024-02-05,Anjali Das,Yes
+ST012,DLF Phase 3 Dark Store 2,Gurugram,DLF Phase 3,Dark Store,2024-12-13,Aditya Reddy,Yes
+ST013,Sector 18 Dark Store 2,Noida,Sector 18,Dark Store,2022-08-16,Vivaan Gupta,Yes
+ST014,Vaishali Nagar Dark Store 2,Jaipur,Vaishali Nagar,Dark Store,2023-02-18,Preeti Sharma,Yes
+ST015,Borivali Dark Store 2,Mumbai,Borivali,Micro Fulfilment Centre,2021-11-30,Krishna Mehta,Yes
+ST016,Viman Nagar Dark Store 2,Pune,Viman Nagar,Dark Store,2024-10-04,Aadhya Iyer,Yes
+ST017,Whitefield Dark Store 2,Bengaluru,Whitefield,Dark Store,2023-12-30,Priya Malhotra,Yes
+ST018,Gachibowli Dark Store 2,Hyderabad,Gachibowli,Micro Fulfilment Centre,2023-02-17,Avni Agarwal,Yes
+ST019,Adyar Dark Store 2,Chennai,Adyar,Micro Fulfilment Centre,2021-04-25,Madhuri Arora,Yes
+ST020,Salt Lake Dark Store 2,Kolkata,Salt Lake,Micro Fulfilment Centre,2023-04-02,Shreya Choudhary,Yes
+ST021,Rohini Dark Store 3,Delhi,Rohini,Dark Store,2024-03-07,Siddharth Kumar,Yes
+ST022,Sector 56 Dark Store 3,Gurugram,Sector 56,Micro Fulfilment Centre,2023-03-22,Deepak Bansal,No
+ST023,Sector 62 Dark Store 3,Noida,Sector 62,Micro Fulfilment Centre,2021-10-13,Tanvi Reddy,Yes
+ST024,Mansarovar Dark Store 3,Jaipur,Mansarovar,Micro Fulfilment Centre,2024-04-10,Krishna Sharma,No
+ST025,Bandra Dark Store 3,Mumbai,Bandra,Dark Store,2021-10-11,Divya Tripathi,No
+ST026,Hinjewadi Dark Store 3,Pune,Hinjewadi,Dark Store,2021-08-13,Varun Reddy,Yes
+ST027,Indiranagar Dark Store 3,Bengaluru,Indiranagar,Micro Fulfilment Centre,2024-05-06,Kavya Ghosh,Yes
+ST028,Miyapur Dark Store 3,Hyderabad,Miyapur,Micro Fulfilment Centre,2024-05-05,Isha Menon,No
+ST029,Anna Nagar Dark Store 3,Chennai,Anna Nagar,Dark Store,2024-10-25,Deepak Nair,Yes
+ST030,Park Street Dark Store 3,Kolkata,Park Street,Micro Fulfilment Centre,2021-08-17,Siddharth Jain,Yes
+ST031,Karol Bagh Dark Store 4,Delhi,Karol Bagh,Dark Store,2023-07-19,Simran Banerjee,Yes
+ST032,DLF Phase 3 Dark Store 4,Gurugram,DLF Phase 3,Dark Store,2023-11-06,Nandini Saxena,Yes
+ST033,Sector 137 Dark Store 4,Noida,Sector 137,Dark Store,2021-11-10,Anjali Patel,Yes
+ST034,Vaishali Nagar Dark Store 4,Jaipur,Vaishali Nagar,Dark Store,2024-05-11,Anjali Iyer,Yes
+ST035,Borivali Dark Store 4,Mumbai,Borivali,Dark Store,2021-08-18,Anjali Kapoor,Yes
+ST036,Viman Nagar Dark Store 4,Pune,Viman Nagar,Dark Store,2021-04-29,Komal Kumar,Yes
+ST037,Whitefield Dark Store 4,Bengaluru,Whitefield,Dark Store,2025-02-07,Aadhya Kapoor,No
+ST038,Madhapur Dark Store 4,Hyderabad,Madhapur,Dark Store,2021-09-20,Vivaan Shetty,No
+ST039,Adyar Dark Store 4,Chennai,Adyar,Micro Fulfilment Centre,2023-12-17,Neha Mishra,No
+ST040,New Town Dark Store 4,Kolkata,New Town,Dark Store,2024-12-31,Harsh Desai,Yes
+ST041,Karol Bagh Dark Store 5,Delhi,Karol Bagh,Micro Fulfilment Centre,2023-06-17,Amit Bansal,No
+ST042,Sector 14 Dark Store 5,Gurugram,Sector 14,Dark Store,2022-04-06,Ankit Menon,Yes
+ST043,Sector 137 Dark Store 5,Noida,Sector 137,Dark Store,2024-04-19,Vivaan Verma,Yes
+ST044,Vaishali Nagar Dark Store 5,Jaipur,Vaishali Nagar,Dark Store,2021-05-26,Ananya Patil,Yes
+ST045,Powai Dark Store 5,Mumbai,Powai,Dark Store,2021-03-06,Vivaan Shetty,Yes
+ST046,Hinjewadi Dark Store 5,Pune,Hinjewadi,Dark Store,2022-07-25,Manish Pillai,No
+ST047,Indiranagar Dark Store 5,Bengaluru,Indiranagar,Dark Store,2025-01-21,Vikram Pillai,No
+ST048,Gachibowli Dark Store 5,Hyderabad,Gachibowli,Micro Fulfilment Centre,2023-04-14,Diya Agarwal,Yes
+ST049,Velachery Dark Store 5,Chennai,Velachery,Dark Store,2024-09-11,Arjun Iyer,No
+ST050,Park Street Dark Store 5,Kolkata,Park Street,Micro Fulfilment Centre,2023-04-22,Aarti Singh,No
