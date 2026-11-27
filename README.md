@@ -1,12 +1,12 @@
 # 🛒 Blinkit – Quick Commerce Sales & Business Performance Analytics
 
-\<p align="center">
-&#x20; \<strong>An End-to-End Business Intelligence Project using Microsoft Power BI\</strong>
-\</p>
+<p align="center">
+  <strong>An End-to-End Business Intelligence Project using Microsoft Power BI</strong>
+</p>
 
-\<p align="center">
-&#x20; 📊 Data Analytics &nbsp; | &nbsp; ⚡ Quick Commerce &nbsp; | &nbsp; 📈 Business Intelligence
-\</p>
+<p align="center">
+  📊 Data Analytics &nbsp; | &nbsp; ⚡ Quick Commerce &nbsp; | &nbsp; 📈 Business Intelligence
+</p>
 
 ---
 
@@ -51,7 +51,7 @@ PowerBI Project/
 │   └── Targets.csv
 │
 ├── 📊 Blinkit – Quick Commerce Sales & Business
-│ 
+│
 ├── 📄 DashBoard.pdf
 │
 └── 📝 README.md
